@@ -1,10 +1,10 @@
 {
   "schemaVersion": 4,
   "nameWithOwner": "dinonoto/AM112911-05_Juv_Alligator",
-  "journalUpdatedAt": "2026-08-07T21:49:19Z",
+  "journalUpdatedAt": "2026-12-17T23:51:27Z",
   "pushedAt": "2026-06-16T17:38:51Z",
   "updatedAt": "2026-06-16T17:39:46Z",
-  "activityAt": "2026-08-03T18:20:36Z",
+  "activityAt": "2026-12-17T21:20:30Z",
   "openIssues": [
     {
       "number": 3,
@@ -31,6 +31,15 @@
       "author": "alorenz-raptor",
       "assignees": [
         "alorenz-raptor"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Digestive System",
+      "url": "https://github.com/dinonoto/AM112911-05_Juv_Alligator/issues/13",
+      "author": "JDynamiteX",
+      "assignees": [
+        "JDynamiteX"
       ]
     }
   ],
